@@ -1,9 +1,22 @@
 # Verbiary
 
-English dictionary laid out as an open book. index.html + data/ (about 53 MB of plain script files, no build step, no server). Live at https://verbiary.useful-indeed.com/
+An English dictionary laid out as an open book.
 
-- data/index.js: where each part starts, and the word-of-the-day list (`daily`).
-- data/words.js: common words for suggestions + irregular forms.
-- data/00.js to 87.js: entries in alphabetical order. Edit text in place; never reorder, add or remove lines.
-- Keep the credits line (`.ui-disc`): WordNet 3.1, Webster 1913, CMU, FrequencyWords (CC BY-SA), Free Dictionary API.
-- The guide under the book: scripts/new_tools_2026_12_25.py + add_deep.py.
+**Live:** https://verbiary.useful-indeed.com
+
+Verbiary is an English dictionary with more than 205,000 entries. Each entry can show numbered meanings with examples, pronunciation, synonyms, antonyms, rhymes, word history, related phrases and the older definition from the 1913 Webster's Unabridged. You can turn the pages from A to Z, save words to study later, and copy a citation in MLA, APA or Chicago style. It also has a word finder for crosswords and tile games, and a quiz that can use your saved words.
+
+## How to use
+
+1. Type a word in the search box and press Enter.
+2. Read the meanings on the left page and everything else on the right.
+3. Press Hear it for the sound, or Save word to keep it for later.
+4. Use the letter tabs or Browse to turn the pages.
+
+## Privacy
+
+Everything runs in your browser. The words you save are kept in this browser only (local storage). Clearing site data removes them. If a word is not in the book, that word is sent to the Free Dictionary API to look for it there.
+
+Part of [useful-indeed](https://useful-indeed.com) — a growing shelf of small, free web tools.
+
+© 2026 useful-indeed. All rights reserved.
